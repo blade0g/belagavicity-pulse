@@ -1,0 +1,256 @@
+/* ==========================================================================
+   Unified cinematic theme for dashboard routes.
+   Everything here is scoped to html.cin-app, which DashboardShell sets only
+   on non-public pages, so the landing and sign-in pages keep their own look.
+   Goal: every dashboard page shares the landing's lime accent, mono labels,
+   hairline panels, pill buttons, grain and cursor.
+   ========================================================================== */
+
+/* ---------- Tokens ---------- */
+html.cin-app {
+  --lime: #c8ff3d;
+  --lime-dim: #a6d92b;
+  --accent: #c8ff3d;
+  --accent-dim: #a6d92b;
+  --text-link: #c8ff3d;
+  --background: #050505;
+  --card: #0b0b0b;
+  --border: rgba(255, 255, 255, 0.1);
+  --text-secondary: #9a9e95;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 6px;
+  --radius-xl: 8px;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+html.cin-app body {
+  background: #050505;
+}
+
+/* Smooth scrolling is driven by Lenis; keep native smooth as a fallback */
+html.cin-app main {
+  scroll-behavior: auto;
+}
+
+/* ---------- Film grain overlay (same as landing) ---------- */
+.cin-grain {
+  position: fixed;
+  inset: -50%;
+  z-index: 60;
+  pointer-events: none;
+  opacity: 0.06;
+  animation: cin-grain-move 0.6s steps(6) infinite;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+}
+
+@keyframes cin-grain-move {
+  0% { transform: translate(0, 0); }
+  25% { transform: translate(-3%, 2%); }
+  50% { transform: translate(2%, -3%); }
+  75% { transform: translate(-2%, -1%); }
+  100% { transform: translate(3%, 3%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cin-grain { animation: none; }
+}
+
+/* ---------- Lime cursor follower (native cursor stays for forms and maps) ---------- */
+.cin-cursor {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 99;
+  pointer-events: none;
+  width: 10px;
+  height: 10px;
+  margin: -5px 0 0 -5px;
+  border-radius: 50%;
+  background: var(--lime);
+  transition: width 0.3s, height 0.3s, margin 0.3s, background 0.3s, border-color 0.3s;
+}
+
+.cin-cursor.on {
+  width: 52px;
+  height: 52px;
+  margin: -26px 0 0 -26px;
+  background: rgba(200, 255, 61, 0.12);
+  border: 1px solid var(--lime);
+}
+
+@media (pointer: coarse) {
+  .cin-cursor { display: none; }
+}
+
+/* ---------- Sidebar: mono nav, lime active state ---------- */
+html.cin-app .sidebar {
+  background: #080808 !important;
+  border-right-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+html.cin-app .nav-item {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  border-radius: 4px;
+}
+
+html.cin-app .nav-item-active {
+  border-color: rgba(200, 255, 61, 0.4) !important;
+  color: var(--lime) !important;
+  background-color: rgba(200, 255, 61, 0.07) !important;
+  box-shadow: none !important;
+  animation: none !important;
+}
+
+html.cin-app .nav-item-active svg {
+  color: var(--lime) !important;
+  animation: none !important;
+}
+
+html.cin-app .citypulse-brand-text {
+  color: #ffffff;
+  text-shadow: 0 0 24px rgba(200, 255, 61, 0.25);
+  letter-spacing: -0.03em;
+}
+
+/* ---------- Accent text and cyan remap ---------- */
+html.cin-app .text-accent {
+  color: var(--lime) !important;
+}
+
+html.cin-app [class*="text-cyan-"] {
+  color: var(--lime);
+}
+
+html.cin-app [class*="border-cyan-"] {
+  border-color: rgba(200, 255, 61, 0.35);
+}
+
+html.cin-app [class*="bg-cyan-"]:not([class*="/"]) {
+  background-color: var(--lime);
+  color: #050505;
+}
+
+/* ---------- Panels and cards: hairline, dark, lime on hover ---------- */
+html.cin-app .glass-panel,
+html.cin-app .page-panel,
+html.cin-app .stat-card-glass,
+html.cin-app .stat-card-3d,
+html.cin-app .stat-subcard {
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.01)), #0b0b0b;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 6px;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: border-color 0.4s ease, transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+html.cin-app .glass-panel:hover,
+html.cin-app .page-panel:hover,
+html.cin-app .stat-card-glass:hover,
+html.cin-app .stat-card-3d:hover,
+html.cin-app .stat-subcard:hover {
+  border-color: var(--lime);
+}
+
+/* ---------- Typography ---------- */
+html.cin-app .page-title,
+html.cin-app .page-title:hover {
+  font-weight: 800;
+  letter-spacing: -0.045em;
+}
+
+html.cin-app h1,
+html.cin-app h2,
+html.cin-app h3 {
+  letter-spacing: -0.03em;
+}
+
+html.cin-app .mono-label,
+html.cin-app .tag,
+html.cin-app .badge,
+html.cin-app .timestamp {
+  font-family: var(--font-mono);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+/* ---------- Buttons: landing pill style ---------- */
+html.cin-app .btn-primary {
+  background: var(--lime);
+  color: #050505;
+  border: 1px solid var(--lime);
+  border-radius: 100px;
+  padding: 0.85rem 1.6rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  transition: background 0.4s ease, border-color 0.4s ease, opacity 0.2s ease;
+}
+
+html.cin-app .btn-primary:hover {
+  background: #ffffff;
+  border-color: #ffffff;
+  opacity: 1;
+}
+
+html.cin-app .btn-secondary {
+  border-radius: 100px;
+  border: 1px solid rgba(200, 255, 61, 0.45);
+  color: var(--lime);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  background: rgba(200, 255, 61, 0.05);
+  transition: background 0.4s ease, color 0.4s ease;
+}
+
+html.cin-app .btn-secondary:hover {
+  background: var(--lime);
+  color: #050505;
+}
+
+/* ---------- Inputs: lime focus ring ---------- */
+html.cin-app .glass-input:focus,
+html.cin-app .glass-select:focus {
+  border-color: var(--lime);
+  box-shadow: 0 0 0 3px rgba(200, 255, 61, 0.12);
+}
+
+/* ---------- Ambient background tones down so it does not fight the grain ---------- */
+html.cin-app .ambient-particles-bg {
+  opacity: 0.5;
+}
+
+/* ---------- Default (unstyled) buttons: the global base paints them solid white.
+   Only buttons that set no bg-/text- utility get the outline pill, so colored
+   actions (e.g. red corridor buttons) keep their own color. ---------- */
+html.cin-app button:not([class*="bg-"]):not([class*="text-"]):not(.btn-primary):not(.btn-secondary):not(.toggle-button-active):not(.toggle-button-inactive) {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 100px;
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  transition: border-color 0.3s ease, color 0.3s ease, background 0.3s ease;
+}
+
+html.cin-app button:not([class*="bg-"]):not([class*="text-"]):not(.btn-primary):not(.btn-secondary):not(.toggle-button-active):not(.toggle-button-inactive):hover:not(:disabled) {
+  border-color: var(--lime);
+  color: var(--lime);
+}
+
+/* Segmented toggles: active segment in lime, inactive stays quiet */
+html.cin-app .toggle-button-active {
+  background: var(--lime) !important;
+  border-color: var(--lime) !important;
+  color: #050505 !important;
+}

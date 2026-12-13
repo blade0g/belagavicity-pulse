@@ -1,0 +1,820 @@
+{
+  "tilakwadi": {
+    "query": "Tilakwadi, Belagavi",
+    "result": {
+      "lat": 15.8368581,
+      "lng": 74.5019281,
+      "display_name": "Tilakwadi, Belagavi, Belagavi taluku, Belagavi, Karnataka, 590006, India",
+      "osm_type": "node",
+      "osm_id": 6039044427,
+      "type": "suburb",
+      "importance": 0.1467254879072251
+    }
+  },
+  "wadagaon": {
+    "query": "Wadagaon, Belagavi",
+    "result": {
+      "lat": 15.8365276,
+      "lng": 74.5234742,
+      "display_name": "Govt Pu College Vadagaon",
+      "osm_type": "N",
+      "osm_id": 8196805383,
+      "type": "college",
+      "via": "photon",
+      "matched_query": "Vadagaon Belagavi"
+    },
+    "rejected_wrong_city": {
+      "lat": 18.1320166,
+      "lng": 77.5250334,
+      "display_name": "Wadagaon, Aurad taluku, Bidar, Karnataka, India"
+    }
+  },
+  "shahapur": {
+    "query": "Shahapur, Belagavi",
+    "result": {
+      "lat": 15.8400681,
+      "lng": 74.5177745,
+      "display_name": "Shahapur, Belagavi, Belagavi taluku, Belagavi, Karnataka, 590003, India",
+      "osm_type": "node",
+      "osm_id": 6039158332,
+      "type": "suburb",
+      "importance": 0.1467254879072251
+    }
+  },
+  "mandoli_road": {
+    "query": "Mandoli Road, Belagavi",
+    "result": null,
+    "exhausted": true,
+    "rejected_low_confidence": {
+      "display_name": "Belagavi",
+      "lat": 15.8490568,
+      "lng": 74.5089431
+    }
+  },
+  "mazagaon": {
+    "query": "Mazagaon, Belagavi",
+    "result": {
+      "lat": 15.9415745,
+      "lng": 74.3262649,
+      "display_name": "Mangaon",
+      "osm_type": "N",
+      "osm_id": 5369065071,
+      "type": "village",
+      "importance": null,
+      "via": "photon",
+      "extra": {
+        "city": null,
+        "district": null,
+        "county": "Chandgad",
+        "osm_key": "place",
+        "osm_value": "village"
+      },
+      "matched_query": "Mazagaon"
+    },
+    "exhausted": true
+  },
+  "ramteerth_nagar": {
+    "query": "Ramteerth Nagar, Belagavi",
+    "result": {
+      "lat": 15.8852297,
+      "lng": 74.5424187,
+      "display_name": "Ramteerth Nagar, Belagavi, Belagavi taluku, Belagavi, Karnataka, 590001, India",
+      "osm_type": "node",
+      "osm_id": 6039158329,
+      "type": "suburb",
+      "importance": 0.1467254879072251
+    }
+  },
+  "raghunath_pet": {
+    "query": "Raghunath Pet, Belagavi",
+    "result": {
+      "lat": 15.8348197,
+      "lng": 74.5040268,
+      "display_name": "Rainbow Hospital, Belagavi",
+      "osm_type": "N",
+      "osm_id": 6947503995,
+      "type": "hospital",
+      "via": "photon",
+      "matched_query": "Raghunath Peth Belagavi"
+    },
+    "exhausted": true
+  },
+  "fourth_gate": {
+    "query": "Fourth Gate, Belagavi",
+    "result": {
+      "lat": 15.8272976,
+      "lng": 74.4995817,
+      "display_name": "third gate",
+      "osm_type": "N",
+      "osm_id": 1473155562,
+      "type": "bus_stop",
+      "via": "photon",
+      "matched_query": "Fourth Gate Belagavi"
+    },
+    "rejected_wrong_city": {
+      "lat": 15.8572666,
+      "lng": 74.5069343,
+      "display_name": "Belagavi, Belagavi taluku, Belagavi, Karnataka, 590001, India"
+    }
+  },
+  "chidambar_nagar": {
+    "query": "Chidambar Nagar, Belagavi",
+    "result": {
+      "lat": 15.8270995,
+      "lng": 74.5012076,
+      "display_name": "Sri Chidambareshwar temple",
+      "osm_type": "N",
+      "osm_id": 6376292798,
+      "type": "place_of_worship",
+      "importance": null,
+      "via": "photon",
+      "extra": {
+        "city": "Belagavi",
+        "district": "Bhagya Nagar",
+        "county": "Belagavi taluku",
+        "osm_key": "amenity",
+        "osm_value": "place_of_worship"
+      },
+      "matched_query": "Chidambar Nagar"
+    },
+    "exhausted": true
+  },
+  "jadhav_nagar": {
+    "query": "Jadhav Nagar, Belagavi",
+    "result": null,
+    "exhausted": true,
+    "rejected_low_confidence": {
+      "display_name": "Belagavi",
+      "lat": 15.8490568,
+      "lng": 74.5089431
+    }
+  },
+  "samgameshwar_nagar": {
+    "query": "Samgameshwar Nagar, Belagavi",
+    "result": {
+      "lat": 15.8782951,
+      "lng": 74.5084834,
+      "display_name": "Sadashiv Nagar",
+      "osm_type": "N",
+      "osm_id": 6039195296,
+      "type": "suburb",
+      "via": "photon",
+      "matched_query": "Sam Gameshwar Nagar Belagavi"
+    },
+    "exhausted": true
+  },
+  "yellur_road": {
+    "query": "Yellur Road, Belagavi",
+    "result": null,
+    "exhausted": true,
+    "rejected_low_confidence": {
+      "display_name": "Belagavi",
+      "lat": 15.8490568,
+      "lng": 74.5089431
+    }
+  },
+  "hindalga": {
+    "query": "Hindalga, Belagavi",
+    "result": {
+      "lat": 15.8712253,
+      "lng": 74.4715435,
+      "display_name": "Hindalga Central Jail, Vengurla Belgaum Road, Hindalaga, Belagavi, Belagavi taluku, Belagavi, Karnataka, 590001, India",
+      "osm_type": "way",
+      "osm_id": 106569068,
+      "type": "prison",
+      "importance": 5.882124055843469e-05
+    }
+  },
+  "anand_nagar": {
+    "query": "Anand Nagar, Belagavi",
+    "result": null,
+    "rejected_wrong_city": {
+      "lat": 13.0346991,
+      "lng": 77.5944561,
+      "display_name": "Anand Nagar, Hebbal, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560024, India"
+    },
+    "rejected_low_confidence": {
+      "display_name": "Belagavi",
+      "lat": 15.8490568,
+      "lng": 74.5089431
+    },
+    "exhausted": true
+  },
+  "mahantesh_nagar": {
+    "query": "Mahantesh Nagar, Belagavi",
+    "result": {
+      "lat": 15.8771393,
+      "lng": 74.5331811,
+      "display_name": "Mahantesh Nagar, Belagavi, Belagavi taluku, Belagavi, Karnataka, 590001, India",
+      "osm_type": "node",
+      "osm_id": 6039158330,
+      "type": "suburb",
+      "importance": 0.1467254879072251
+    }
+  },
+  "shivateerth_colony": {
+    "query": "Shivateerth Colony, Belagavi",
+    "result": {
+      "lat": 15.8478216,
+      "lng": 74.5172862,
+      "display_name": "Shivaji Garden",
+      "osm_type": "W",
+      "osm_id": 74325982,
+      "type": "park",
+      "via": "photon",
+      "matched_query": "Shiva Teerth Belagavi"
+    },
+    "exhausted": true
+  },
+  "shiv_bhushan_nagar": {
+    "query": "Shiva Basava Nagar, Belagavi",
+    "result": {
+      "lat": 15.8478216,
+      "lng": 74.5172862,
+      "display_name": "Shivaji Garden",
+      "osm_type": "W",
+      "osm_id": 74325982,
+      "type": "park",
+      "importance": null,
+      "via": "photon",
+      "extra": {
+        "city": "Belagavi",
+        "district": "Shastri Nagar",
+        "county": "Belagavi taluku",
+        "osm_key": "leisure",
+        "osm_value": "park"
+      },
+      "matched_query": "Shiva Basava Nagar"
+    },
+    "exhausted": true
+  },
+  "kanabargi": {
+    "query": "Kanabargi, Belagavi",
+    "result": {
+      "lat": 15.8913164,
+      "lng": 74.5540656,
+      "display_name": "Kanbargi Pond, Auto Nagar, Belagavi, Belagavi taluku, Belagavi, Karnataka, 590001, India",
+      "osm_type": "way",
+      "osm_id": 201585540,
+      "type": "water",
+      "importance": 0.10672548790722512,
+      "via": "nominatim",
+      "matched_query": "Kanbargi, Belagavi"
+    }
+  },
+  "rani_channamma_nagar": {
+    "query": "Rani Channamma Nagar, Belagavi",
+    "result": {
+      "lat": 15.827104,
+      "lng": 74.490695,
+      "display_name": "Rani Chennamma Nagar",
+      "osm_type": "N",
+      "osm_id": 6039158334,
+      "type": "suburb",
+      "importance": null,
+      "via": "photon",
+      "extra": {
+        "city": "Belagavi",
+        "district": null,
+        "county": "Belagavi taluku",
+        "osm_key": "place",
+        "osm_value": "suburb"
+      },
+      "matched_query": "Rani Channamma Nagar"
+    },
+    "exhausted": true
+  },
+  "shastri_nagar": {
+    "query": "Shastri Nagar, Belagavi",
+    "result": {
+      "lat": 15.8490568,
+      "lng": 74.5089431,
+      "display_name": "Belagavi, Station Road, Shastri Nagar, Belagavi, Belagavi taluku, Belagavi, Karnataka, 590001, India",
+      "osm_type": "node",
+      "osm_id": 582437498,
+      "type": "station",
+      "importance": 0.311877314681546
+    }
+  },
+  "kapileshwar_colony": {
+    "query": "Kapileshwar Colony, Belagavi",
+    "result": {
+      "lat": 15.8239065,
+      "lng": 74.4822462,
+      "display_name": "Postal Colony",
+      "osm_type": "N",
+      "osm_id": 12323761234,
+      "type": "neighbourhood",
+      "via": "photon",
+      "matched_query": "Kapileshwar Colony Belagavi"
+    },
+    "exhausted": true
+  },
+  "udyambag": {
+    "query": "Udyambag, Belagavi",
+    "result": {
+      "lat": 15.8174629,
+      "lng": 74.4926262,
+      "display_name": "Udyambag, Belagavi, Belagavi taluku, Belagavi, Karnataka, 590008, India",
+      "osm_type": "node",
+      "osm_id": 6039044459,
+      "type": "suburb",
+      "importance": 0.1467254879072251
+    }
+  },
+  "vadgaon": {
+    "query": "Vadgaon, Belagavi",
+    "result": {
+      "lat": 15.8335862,
+      "lng": 74.5242118,
+      "display_name": "Vadgaon, Belagavi, Belagavi taluku, Belagavi, Karnataka, 590005, India",
+      "osm_type": "node",
+      "osm_id": 6039158337,
+      "type": "suburb",
+      "importance": 0.1467254879072251
+    }
+  },
+  "hanuman_nagar": {
+    "query": "Hanuman Nagar, Belagavi",
+    "result": {
+      "lat": 15.8749891,
+      "lng": 74.4920911,
+      "display_name": "Hanuman Nagar Road, Jay Nagar, Sadashiv Nagar, Belagavi, Belagavi taluku, Belagavi, Karnataka, 590001, India",
+      "osm_type": "way",
+      "osm_id": 154099298,
+      "type": "tertiary",
+      "importance": 0.05339215457389178
+    }
+  },
+  "veerbhadra_nagar": {
+    "query": "Veerbhadra Nagar, Belagavi",
+    "result": {
+      "lat": 15.8708365,
+      "lng": 74.5214787,
+      "display_name": "Veerbhadra Mandir, 4th Cross Road, Subhash Nagar, Belagavi, Belagavi taluku, Belagavi, Karnataka, 590001, India",
+      "osm_type": "node",
+      "osm_id": 6853738199,
+      "type": "place_of_worship",
+      "importance": 5.882124055843469e-05
+    }
+  },
+  "shivaji_nagar": {
+    "query": "Shivaji Nagar, Belagavi",
+    "result": {
+      "lat": 15.8478216,
+      "lng": 74.5172862,
+      "display_name": "Shivaji Garden, Shastri Nagar, Belagavi, Belagavi taluku, Belagavi, Karnataka, 590001, India",
+      "osm_type": "way",
+      "osm_id": 74325982,
+      "type": "park",
+      "importance": 0.08005882124055845
+    }
+  },
+  "maratha_colony": {
+    "query": "Maratha Colony, Belagavi",
+    "result": {
+      "lat": 15.8434901,
+      "lng": 74.5012241,
+      "display_name": "Maratha Colony, Tilakwadi, Belagavi, Belagavi taluku, Belagavi, Karnataka, 590001, India",
+      "osm_type": "node",
+      "osm_id": 12330366759,
+      "type": "neighbourhood",
+      "importance": 0.08005882124055845
+    }
+  },
+  "nanawadi": {
+    "query": "Nanawadi, Belagavi",
+    "result": {
+      "lat": 15.8429556,
+      "lng": 74.4954843,
+      "display_name": "Nanawadi 2nd Cross, Tilakwadi, Belagavi, Belagavi taluku, Belagavi, Karnataka, 590001, India",
+      "osm_type": "way",
+      "osm_id": 73975206,
+      "type": "residential",
+      "importance": 0.05339215457389178
+    }
+  },
+  "khasbag": {
+    "query": "Khasbag, Belagavi",
+    "result": {
+      "lat": 15.8455126,
+      "lng": 74.521649,
+      "display_name": "Urban Primary Health Center Khasbag, Pune Bengaluru Road, Shahapur, Belagavi, Belagavi taluku, Belagavi, Karnataka, 590001, India",
+      "osm_type": "node",
+      "osm_id": 8188037042,
+      "type": "hospital",
+      "importance": 5.882124055843469e-05
+    }
+  },
+  "camp": {
+    "query": "Camp, Belagavi",
+    "result": {
+      "lat": 15.8490568,
+      "lng": 74.5089431,
+      "display_name": "Belagavi, Station Road, Shastri Nagar, Belagavi, Belagavi taluku, Belagavi, Karnataka, 590001, India",
+      "osm_type": "node",
+      "osm_id": 582437498,
+      "type": "station",
+      "importance": 0.311877314681546
+    }
+  },
+  "sadashiv_nagar": {
+    "query": "Sadashiv Nagar, Belagavi",
+    "result": {
+      "lat": 15.8782951,
+      "lng": 74.5084834,
+      "display_name": "Sadashiv Nagar, Belagavi, Belagavi taluku, Belagavi, Karnataka, 590001, India",
+      "osm_type": "node",
+      "osm_id": 6039195296,
+      "type": "suburb",
+      "importance": 0.1467254879072251
+    }
+  },
+  "angol": {
+    "query": "Angol, Belagavi",
+    "result": {
+      "lat": 15.8229951,
+      "lng": 74.5030977,
+      "display_name": "Angol, Belagavi, Belagavi taluku, Belagavi, Karnataka, 590006, India",
+      "osm_type": "node",
+      "osm_id": 4063638449,
+      "type": "suburb",
+      "importance": 0.1467254879072251
+    }
+  },
+  "hindwadi": {
+    "query": "Hindwadi, Belagavi",
+    "result": {
+      "lat": 15.8343621,
+      "lng": 74.5182582,
+      "display_name": "Hindwadi Road, Adarsh Nagar, Belagavi, Belagavi taluku, Belagavi, Karnataka, 590001, India",
+      "osm_type": "way",
+      "osm_id": 201231539,
+      "type": "tertiary",
+      "importance": 0.05339215457389178
+    }
+  },
+  "sambhaji_nagar": {
+    "query": "Sambhaji Nagar, Belagavi",
+    "result": {
+      "lat": 15.8507451,
+      "lng": 74.5171088,
+      "display_name": "Sambhaji Galli, Shastri Nagar, Belagavi, Belagavi taluku, Belagavi, Karnataka, 590001, India",
+      "osm_type": "way",
+      "osm_id": 201874392,
+      "type": "residential",
+      "importance": 0.05339215457389178
+    }
+  },
+  "keshav_nagar": {
+    "query": "Keshav Nagar, Belagavi",
+    "result": null,
+    "exhausted": true,
+    "rejected_low_confidence": {
+      "display_name": "Belagavi",
+      "lat": 15.8490568,
+      "lng": 74.5089431
+    }
+  },
+  "laxmi_nagar": {
+    "query": "Laxmi Nagar, Belagavi",
+    "result": {
+      "lat": 15.8310771,
+      "lng": 74.4973756,
+      "display_name": "Rani Laxmi Bai Road, Tilakwadi, Belagavi, Belagavi taluku, Belagavi, Karnataka, 590001, India",
+      "osm_type": "way",
+      "osm_id": 1208420701,
+      "type": "residential",
+      "importance": 0.05339215457389178
+    }
+  },
+  "bastawad": {
+    "query": "Bastawad, Belagavi",
+    "result": {
+      "lat": 15.8097529,
+      "lng": 74.5597333,
+      "display_name": "Bastawad, Belagavi taluku, Belagavi, Karnataka, 590020, India",
+      "osm_type": "node",
+      "osm_id": 1131416987,
+      "type": "village",
+      "importance": 0.1467254879072251
+    }
+  },
+  "modaga": {
+    "query": "Modaga, Belagavi",
+    "result": {
+      "lat": 15.8826705,
+      "lng": 74.6466064,
+      "display_name": "Modage, Belagavi taluku, Belagavi, Karnataka, 591103, India",
+      "osm_type": "node",
+      "osm_id": 5434087688,
+      "type": "village",
+      "importance": 0.1467254879072251
+    }
+  },
+  "macche": {
+    "query": "Macche, Belagavi",
+    "result": {
+      "lat": 15.7915932,
+      "lng": 74.4840647,
+      "display_name": "Machhe, Belagavi taluku, Belagavi, Karnataka, 590014, India",
+      "osm_type": "node",
+      "osm_id": 2421098416,
+      "type": "village",
+      "importance": 0.1467254879072251,
+      "via": "nominatim",
+      "matched_query": "Machhe, Belagavi"
+    }
+  },
+  "halaga": {
+    "query": "Halaga, Belagavi",
+    "result": {
+      "lat": 15.8215819,
+      "lng": 74.5618976,
+      "display_name": "Halaga, Belagavi taluku, Belagavi, Karnataka, 590020, India",
+      "osm_type": "node",
+      "osm_id": 2419912415,
+      "type": "village",
+      "importance": 0.1467254879072251
+    }
+  },
+  "sambra": {
+    "query": "Sambra, Belagavi",
+    "result": {
+      "lat": 15.8694928,
+      "lng": 74.6110659,
+      "display_name": "Sambra, Belagavi taluku, Belagavi, Karnataka, 591124, India",
+      "osm_type": "node",
+      "osm_id": 692152828,
+      "type": "village",
+      "importance": 0.1467254879072251
+    }
+  },
+  "peeranwadi": {
+    "query": "Peeranwadi, Belagavi",
+    "result": {
+      "lat": 15.8004619,
+      "lng": 74.4791015,
+      "display_name": "Ansar Masjid Piranwadi, NH748AA, Udyambag, Piranawadi, Belagavi taluku, Belagavi, Karnataka, 590001, India",
+      "osm_type": "node",
+      "osm_id": 8196833813,
+      "type": "place_of_worship",
+      "importance": 5.882124055843469e-05,
+      "via": "nominatim",
+      "matched_query": "Piranwadi, Belagavi"
+    }
+  },
+  "dhamane": {
+    "query": "Dhamane, Belagavi",
+    "result": {
+      "lat": 15.812322,
+      "lng": 74.2915047,
+      "display_name": "Dhamne",
+      "osm_type": "N",
+      "osm_id": 2820170763,
+      "type": "village",
+      "importance": null,
+      "via": "photon",
+      "extra": {
+        "city": null,
+        "district": null,
+        "county": "Belagavi taluku",
+        "osm_key": "place",
+        "osm_value": "village"
+      },
+      "matched_query": "Dhamane"
+    },
+    "exhausted": true
+  },
+  "kakati": {
+    "query": "Kakati, Belagavi",
+    "result": {
+      "lat": 15.9326725,
+      "lng": 74.5255528,
+      "display_name": "Kakati, Belagavi taluku, Belagavi, Karnataka, India",
+      "osm_type": "node",
+      "osm_id": 1131418089,
+      "type": "village",
+      "importance": 0.1467254879072251
+    }
+  },
+  "honaga": {
+    "query": "Honaga, Belagavi",
+    "result": {
+      "lat": 15.9513416,
+      "lng": 74.5177194,
+      "display_name": "Honaga, Belagavi taluku, Belagavi, Karnataka, 591156, India",
+      "osm_type": "node",
+      "osm_id": 1131416885,
+      "type": "village",
+      "importance": 0.1467254879072251
+    }
+  },
+  "bennali": {
+    "query": "Bennali, Belagavi",
+    "result": {
+      "lat": 15.8694511,
+      "lng": 74.4558753,
+      "display_name": "Bennali Road, Benakanahalli, Belagavi taluku, Belagavi, Karnataka, 590006, India",
+      "osm_type": "way",
+      "osm_id": 591570142,
+      "type": "tertiary",
+      "importance": 0.05339215457389178
+    }
+  },
+  "college_road": {
+    "query": "College Road, Belagavi",
+    "result": {
+      "lat": 15.8334914,
+      "lng": 74.5103934,
+      "display_name": "GSS Gogte College Road, Adarsh Nagar, Belagavi, Belagavi taluku, Belagavi, Karnataka, 590001, India",
+      "osm_type": "way",
+      "osm_id": 840848456,
+      "type": "secondary",
+      "importance": 0.05339215457389178
+    }
+  },
+  "gogte_circle": {
+    "query": "Gogte Circle, Belagavi",
+    "result": {
+      "lat": 15.8479703,
+      "lng": 74.5069398,
+      "display_name": "Gogte Circle, Congress Road, Maratha Colony, Tilakwadi, Belagavi, Belagavi taluku, Belagavi, Karnataka, 590001, India",
+      "osm_type": "node",
+      "osm_id": 2406702755,
+      "type": "yes",
+      "importance": 5.882124055843469e-05,
+      "via": "nominatim-bounded",
+      "matched_query": "Gogte Circle"
+    },
+    "exhausted": true
+  },
+  "atal_bihari_vajpayee_marg": {
+    "query": "Shri Atal Bihari Vajpayee Marg, Belagavi",
+    "result": {
+      "lat": 15.8402558,
+      "lng": 74.5083306,
+      "display_name": "Shri Basaveshwara, Atal Bihari Vajpayee Marg, Tilakwadi, Belagavi, Belagavi taluku, Belagavi, Karnataka, 590001, India",
+      "osm_type": "node",
+      "osm_id": 11140361822,
+      "type": "artwork",
+      "importance": 5.882124055843469e-05
+    }
+  },
+  "bemco_cross": {
+    "query": "Bemco Cross, Belagavi",
+    "result": {
+      "lat": 15.8190643,
+      "lng": 74.4927407,
+      "display_name": "BEMCO Hydraulics, Belgaum - Panaji Highway, Udayambag Industrial Area, Udyambag, Piranawadi, Belagavi taluku, Belagavi, Karnataka, 590001, India",
+      "osm_type": "way",
+      "osm_id": 201879887,
+      "type": "industrial",
+      "importance": 5.882124055843469e-05,
+      "via": "nominatim",
+      "matched_query": "BEMCO, Belagavi"
+    }
+  },
+  "khadarawadi_cross": {
+    "query": "Khadarawadi Cross, Belagavi",
+    "result": {
+      "lat": 15.8107941,
+      "lng": 74.4757098,
+      "display_name": "Jamiya Masjid Khadarwadi, NH748AA, Udyambag, Piranawadi, Belagavi taluku, Belagavi, Karnataka, 590001, India",
+      "osm_type": "node",
+      "osm_id": 8196833803,
+      "type": "place_of_worship",
+      "importance": 5.882124055843469e-05,
+      "via": "nominatim",
+      "matched_query": "Khadarwadi, Belagavi"
+    }
+  },
+  "third_gate": {
+    "query": "Third Gate, Belagavi",
+    "result": {
+      "lat": 15.8272976,
+      "lng": 74.4995817,
+      "display_name": "third gate, Congress Road, Udayambag Industrial Area, Udyambag, Belagavi, Belagavi taluku, Belagavi, Karnataka, 590001, India",
+      "osm_type": "node",
+      "osm_id": 1473155562,
+      "type": "bus_stop",
+      "importance": 5.882124055843469e-05
+    }
+  },
+  "belagavi_khanapur_road": {
+    "query": "Belagavi Khanapur Road",
+    "result": {
+      "lat": 15.8291069,
+      "lng": 74.5007179,
+      "display_name": "Khanapur Road, Bhagya Nagar, Belagavi, Belagavi taluku, Belagavi, Karnataka, 590001, India",
+      "osm_type": "way",
+      "osm_id": 1219696070,
+      "type": "unclassified",
+      "importance": 0.05339215457389178
+    }
+  },
+  "nh48_bedekollamath": {
+    "query": "Bedekollamath, Belagavi",
+    "result": null,
+    "exhausted": true
+  },
+  "chennamma_circle": {
+    "query": "Chennamma Circle, Belagavi",
+    "result": {
+      "lat": 15.8672871,
+      "lng": 74.5117036,
+      "display_name": "Rani Chennamma Circle, Khade Bazar, Belagavi, Belagavi taluku, Belagavi, Karnataka, 590001, India",
+      "osm_type": "way",
+      "osm_id": 321455352,
+      "type": "trunk",
+      "importance": 0.05339215457389178
+    }
+  },
+  "rpd_circle": {
+    "query": "RPD Circle, Belagavi",
+    "result": {
+      "lat": 15.8336838,
+      "lng": 74.5064455,
+      "display_name": "RPD ground",
+      "osm_type": "W",
+      "osm_id": 134100159,
+      "type": "pitch",
+      "via": "photon",
+      "matched_query": "RPD Circle Belagavi"
+    },
+    "exhausted": true
+  },
+  "congress_road": {
+    "query": "Congress Road, Belagavi",
+    "result": {
+      "lat": 15.8306011,
+      "lng": 74.5000267,
+      "display_name": "Congress Road, Udayambag Industrial Area, Udyambag, Belagavi, Belagavi taluku, Belagavi, Karnataka, 590001, India",
+      "osm_type": "way",
+      "osm_id": 840491851,
+      "type": "trunk",
+      "importance": 0.05339215457389178
+    }
+  },
+  "khanapur_road": {
+    "query": "Khanapur Road, Belagavi",
+    "result": {
+      "lat": 15.8402853,
+      "lng": 74.5138974,
+      "display_name": "Khanapur Road, Shahapur, Belagavi, Belagavi taluku, Belagavi, Karnataka, 590001, India",
+      "osm_type": "way",
+      "osm_id": 840859776,
+      "type": "secondary",
+      "importance": 0.05339215457389178
+    }
+  },
+  "peeranwadi_bypass": {
+    "query": "Peeranwadi Bypass, Belagavi",
+    "result": null,
+    "exhausted": true,
+    "rejected_low_confidence": {
+      "display_name": "NH 4a bypass",
+      "lat": 15.6210334,
+      "lng": 74.5045
+    }
+  },
+  "hidkal_dam": {
+    "query": "Hidkal Dam",
+    "result": null,
+    "exhausted": true
+  },
+  "suvarna_soudha": {
+    "query": "Suvarna Soudha, Belagavi",
+    "result": {
+      "lat": 15.8136532,
+      "lng": 74.5703789,
+      "display_name": "Suvarna Vidhana Soudha, NH48, Halaga, Belagavi taluku, Belagavi, Karnataka, 590003, India",
+      "osm_type": "way",
+      "osm_id": 400127658,
+      "type": "government",
+      "importance": 5.882124055843469e-05
+    }
+  },
+  "rani_channamma_stadium": {
+    "query": "Rani Channamma Stadium, Belagavi",
+    "result": {
+      "lat": 15.827104,
+      "lng": 74.490695,
+      "display_name": "Rani Chennamma Nagar",
+      "osm_type": "N",
+      "osm_id": 6039158334,
+      "type": "suburb",
+      "importance": null,
+      "via": "photon",
+      "extra": {
+        "city": "Belagavi",
+        "district": null,
+        "county": "Belagavi taluku",
+        "osm_key": "place",
+        "osm_value": "suburb"
+      },
+      "matched_query": "Rani Channamma Stadium"
+    },
+    "exhausted": true
+  }
+}

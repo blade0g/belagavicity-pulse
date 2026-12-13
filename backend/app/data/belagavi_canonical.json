@@ -1,0 +1,1204 @@
+{
+  "city": "Belagavi",
+  "alias": "Belgaum",
+  "household_size": 4.0,
+  "center": {
+    "lat": 15.8573,
+    "lng": 74.5069
+  },
+  "wards": [
+    {
+      "name": "BCC Ward 1 — Samgameshwar Nagar",
+      "bcc_ward_number": 1,
+      "lat": 15.8783,
+      "lng": 74.50848,
+      "population": 14354,
+      "population_simulated": true,
+      "localities": [
+        "Samgameshwar Nagar"
+      ],
+      "approximate": true,
+      "centroid_source": "mean of geocoded localities",
+      "coordinates": [
+        [
+          74.50848,
+          15.8783
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 2 — Sadashiv Nagar",
+      "bcc_ward_number": 2,
+      "lat": 15.8783,
+      "lng": 74.50848,
+      "population": 14354,
+      "population_simulated": true,
+      "localities": [
+        "Sadashiv Nagar"
+      ],
+      "approximate": true,
+      "centroid_source": "mean of geocoded localities",
+      "coordinates": [
+        [
+          74.50848,
+          15.8783
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 3 — Veerbhadra Nagar",
+      "bcc_ward_number": 3,
+      "lat": 15.87084,
+      "lng": 74.52148,
+      "population": 14354,
+      "population_simulated": true,
+      "localities": [
+        "Veerbhadra Nagar"
+      ],
+      "approximate": true,
+      "centroid_source": "mean of geocoded localities",
+      "coordinates": [
+        [
+          74.52148,
+          15.87084
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 4 — Ramteerth Nagar",
+      "bcc_ward_number": 4,
+      "lat": 15.88523,
+      "lng": 74.54242,
+      "population": 14354,
+      "population_simulated": true,
+      "localities": [
+        "Ramteerth Nagar"
+      ],
+      "approximate": true,
+      "centroid_source": "mean of geocoded localities",
+      "coordinates": [
+        [
+          74.54242,
+          15.88523
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 5 — Mahantesh Nagar",
+      "bcc_ward_number": 5,
+      "lat": 15.87714,
+      "lng": 74.53318,
+      "population": 14354,
+      "population_simulated": true,
+      "localities": [
+        "Mahantesh Nagar"
+      ],
+      "approximate": true,
+      "centroid_source": "mean of geocoded localities",
+      "coordinates": [
+        [
+          74.53318,
+          15.87714
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 6 — Kanabargi",
+      "bcc_ward_number": 6,
+      "lat": 15.89132,
+      "lng": 74.55407,
+      "population": 14354,
+      "population_simulated": true,
+      "localities": [
+        "Kanabargi"
+      ],
+      "approximate": true,
+      "centroid_source": "mean of geocoded localities",
+      "coordinates": [
+        [
+          74.55407,
+          15.89132
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 7 — Sambhaji Nagar",
+      "bcc_ward_number": 7,
+      "lat": 15.85075,
+      "lng": 74.51711,
+      "population": 14354,
+      "population_simulated": true,
+      "localities": [
+        "Sambhaji Nagar"
+      ],
+      "approximate": true,
+      "centroid_source": "mean of geocoded localities",
+      "coordinates": [
+        [
+          74.51711,
+          15.85075
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 8 — Khasbag",
+      "bcc_ward_number": 8,
+      "lat": 15.84551,
+      "lng": 74.52165,
+      "population": 14354,
+      "population_simulated": true,
+      "localities": [
+        "Khasbag"
+      ],
+      "approximate": true,
+      "centroid_source": "mean of geocoded localities",
+      "coordinates": [
+        [
+          74.52165,
+          15.84551
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 9 — Shivateerth Colony",
+      "bcc_ward_number": 9,
+      "lat": 15.84782,
+      "lng": 74.51729,
+      "population": 14354,
+      "population_simulated": true,
+      "localities": [
+        "Shivateerth Colony"
+      ],
+      "approximate": true,
+      "centroid_source": "mean of geocoded localities",
+      "coordinates": [
+        [
+          74.51729,
+          15.84782
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 10 — Shiva Basava Nagar",
+      "bcc_ward_number": 10,
+      "lat": 15.84782,
+      "lng": 74.51729,
+      "population": 14354,
+      "population_simulated": true,
+      "localities": [
+        "Shiva Basava Nagar"
+      ],
+      "approximate": true,
+      "centroid_source": "mean of geocoded localities",
+      "coordinates": [
+        [
+          74.51729,
+          15.84782
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 11 — Shivaji Nagar",
+      "bcc_ward_number": 11,
+      "lat": 15.84782,
+      "lng": 74.51729,
+      "population": 14354,
+      "population_simulated": true,
+      "localities": [
+        "Shivaji Nagar"
+      ],
+      "approximate": true,
+      "centroid_source": "mean of geocoded localities",
+      "coordinates": [
+        [
+          74.51729,
+          15.84782
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 12 — Wadagaon",
+      "bcc_ward_number": 12,
+      "lat": 15.83653,
+      "lng": 74.52347,
+      "population": 14354,
+      "population_simulated": true,
+      "localities": [
+        "Wadagaon"
+      ],
+      "approximate": true,
+      "centroid_source": "mean of geocoded localities",
+      "coordinates": [
+        [
+          74.52347,
+          15.83653
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 13 — Vadgaon",
+      "bcc_ward_number": 13,
+      "lat": 15.83359,
+      "lng": 74.52421,
+      "population": 14354,
+      "population_simulated": true,
+      "localities": [
+        "Vadgaon"
+      ],
+      "approximate": true,
+      "centroid_source": "mean of geocoded localities",
+      "coordinates": [
+        [
+          74.52421,
+          15.83359
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 14 — Shahapur",
+      "bcc_ward_number": 14,
+      "lat": 15.84007,
+      "lng": 74.51777,
+      "population": 14354,
+      "population_simulated": true,
+      "localities": [
+        "Shahapur"
+      ],
+      "approximate": true,
+      "centroid_source": "mean of geocoded localities",
+      "coordinates": [
+        [
+          74.51777,
+          15.84007
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 15 — Hindwadi",
+      "bcc_ward_number": 15,
+      "lat": 15.83436,
+      "lng": 74.51826,
+      "population": 14354,
+      "population_simulated": true,
+      "localities": [
+        "Hindwadi"
+      ],
+      "approximate": true,
+      "centroid_source": "mean of geocoded localities",
+      "coordinates": [
+        [
+          74.51826,
+          15.83436
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 16 — Shastri Nagar",
+      "bcc_ward_number": 16,
+      "lat": 15.84906,
+      "lng": 74.50894,
+      "population": 14354,
+      "population_simulated": true,
+      "localities": [
+        "Shastri Nagar"
+      ],
+      "approximate": true,
+      "centroid_source": "mean of geocoded localities",
+      "coordinates": [
+        [
+          74.50894,
+          15.84906
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 17 — Camp",
+      "bcc_ward_number": 17,
+      "lat": 15.84906,
+      "lng": 74.50894,
+      "population": 14354,
+      "population_simulated": true,
+      "localities": [
+        "Camp"
+      ],
+      "approximate": true,
+      "centroid_source": "mean of geocoded localities",
+      "coordinates": [
+        [
+          74.50894,
+          15.84906
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 18 — Angol",
+      "bcc_ward_number": 18,
+      "lat": 15.823,
+      "lng": 74.5031,
+      "population": 14354,
+      "population_simulated": true,
+      "localities": [
+        "Angol"
+      ],
+      "approximate": true,
+      "centroid_source": "mean of geocoded localities",
+      "coordinates": [
+        [
+          74.5031,
+          15.823
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 19 — Raghunath Pet",
+      "bcc_ward_number": 19,
+      "lat": 15.83482,
+      "lng": 74.50403,
+      "population": 14354,
+      "population_simulated": true,
+      "localities": [
+        "Raghunath Pet"
+      ],
+      "approximate": true,
+      "centroid_source": "mean of geocoded localities",
+      "coordinates": [
+        [
+          74.50403,
+          15.83482
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 20 — Chidambar Nagar",
+      "bcc_ward_number": 20,
+      "lat": 15.8271,
+      "lng": 74.50121,
+      "population": 14354,
+      "population_simulated": true,
+      "localities": [
+        "Chidambar Nagar"
+      ],
+      "approximate": true,
+      "centroid_source": "mean of geocoded localities",
+      "coordinates": [
+        [
+          74.50121,
+          15.8271
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 21 — Tilakwadi",
+      "bcc_ward_number": 21,
+      "lat": 15.83686,
+      "lng": 74.50193,
+      "population": 14354,
+      "population_simulated": true,
+      "localities": [
+        "Tilakwadi"
+      ],
+      "approximate": true,
+      "centroid_source": "mean of geocoded localities",
+      "coordinates": [
+        [
+          74.50193,
+          15.83686
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 22 — Fourth Gate",
+      "bcc_ward_number": 22,
+      "lat": 15.8273,
+      "lng": 74.49958,
+      "population": 14354,
+      "population_simulated": true,
+      "localities": [
+        "Fourth Gate"
+      ],
+      "approximate": true,
+      "centroid_source": "mean of geocoded localities",
+      "coordinates": [
+        [
+          74.49958,
+          15.8273
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 23 — Udyambag",
+      "bcc_ward_number": 23,
+      "lat": 15.81746,
+      "lng": 74.49263,
+      "population": 14354,
+      "population_simulated": true,
+      "localities": [
+        "Udyambag"
+      ],
+      "approximate": true,
+      "centroid_source": "mean of geocoded localities",
+      "coordinates": [
+        [
+          74.49263,
+          15.81746
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 24 — Laxmi Nagar",
+      "bcc_ward_number": 24,
+      "lat": 15.83108,
+      "lng": 74.49738,
+      "population": 14354,
+      "population_simulated": true,
+      "localities": [
+        "Laxmi Nagar"
+      ],
+      "approximate": true,
+      "centroid_source": "mean of geocoded localities",
+      "coordinates": [
+        [
+          74.49738,
+          15.83108
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 25 — Maratha Colony",
+      "bcc_ward_number": 25,
+      "lat": 15.84349,
+      "lng": 74.50122,
+      "population": 14354,
+      "population_simulated": true,
+      "localities": [
+        "Maratha Colony"
+      ],
+      "approximate": true,
+      "centroid_source": "mean of geocoded localities",
+      "coordinates": [
+        [
+          74.50122,
+          15.84349
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 26 — Rani Channamma Nagar",
+      "bcc_ward_number": 26,
+      "lat": 15.8271,
+      "lng": 74.4907,
+      "population": 14354,
+      "population_simulated": true,
+      "localities": [
+        "Rani Channamma Nagar"
+      ],
+      "approximate": true,
+      "centroid_source": "mean of geocoded localities",
+      "coordinates": [
+        [
+          74.4907,
+          15.8271
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 27 — Kapileshwar Colony",
+      "bcc_ward_number": 27,
+      "lat": 15.82391,
+      "lng": 74.48225,
+      "population": 14354,
+      "population_simulated": true,
+      "localities": [
+        "Kapileshwar Colony"
+      ],
+      "approximate": true,
+      "centroid_source": "mean of geocoded localities",
+      "coordinates": [
+        [
+          74.48225,
+          15.82391
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 28 — Nanawadi",
+      "bcc_ward_number": 28,
+      "lat": 15.84296,
+      "lng": 74.49548,
+      "population": 14354,
+      "population_simulated": true,
+      "localities": [
+        "Nanawadi"
+      ],
+      "approximate": true,
+      "centroid_source": "mean of geocoded localities",
+      "coordinates": [
+        [
+          74.49548,
+          15.84296
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 29 — Hindalga",
+      "bcc_ward_number": 29,
+      "lat": 15.87123,
+      "lng": 74.47154,
+      "population": 14354,
+      "population_simulated": true,
+      "localities": [
+        "Hindalga"
+      ],
+      "approximate": true,
+      "centroid_source": "mean of geocoded localities",
+      "coordinates": [
+        [
+          74.47154,
+          15.87123
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 30 — Mazagaon",
+      "bcc_ward_number": 30,
+      "lat": 15.94157,
+      "lng": 74.32626,
+      "population": 14354,
+      "population_simulated": true,
+      "localities": [
+        "Mazagaon"
+      ],
+      "approximate": true,
+      "centroid_source": "mean of geocoded localities",
+      "coordinates": [
+        [
+          74.32626,
+          15.94157
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 31 — Hanuman Nagar",
+      "bcc_ward_number": 31,
+      "lat": 15.87499,
+      "lng": 74.49209,
+      "population": 14354,
+      "population_simulated": true,
+      "localities": [
+        "Hanuman Nagar"
+      ],
+      "approximate": true,
+      "centroid_source": "mean of geocoded localities",
+      "coordinates": [
+        [
+          74.49209,
+          15.87499
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 32",
+      "bcc_ward_number": 32,
+      "lat": 15.83795,
+      "lng": 74.39947,
+      "population": 5742,
+      "population_simulated": true,
+      "localities": [],
+      "approximate": true,
+      "centroid_source": "interpolated ring position (no locality assigned)",
+      "coordinates": [
+        [
+          74.39947,
+          15.83795
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 33",
+      "bcc_ward_number": 33,
+      "lat": 15.82856,
+      "lng": 74.40266,
+      "population": 5742,
+      "population_simulated": true,
+      "localities": [],
+      "approximate": true,
+      "centroid_source": "interpolated ring position (no locality assigned)",
+      "coordinates": [
+        [
+          74.40266,
+          15.82856
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 34",
+      "bcc_ward_number": 34,
+      "lat": 15.81951,
+      "lng": 74.40707,
+      "population": 5742,
+      "population_simulated": true,
+      "localities": [],
+      "approximate": true,
+      "centroid_source": "interpolated ring position (no locality assigned)",
+      "coordinates": [
+        [
+          74.40707,
+          15.81951
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 35",
+      "bcc_ward_number": 35,
+      "lat": 15.8109,
+      "lng": 74.41265,
+      "population": 5742,
+      "population_simulated": true,
+      "localities": [],
+      "approximate": true,
+      "centroid_source": "interpolated ring position (no locality assigned)",
+      "coordinates": [
+        [
+          74.41265,
+          15.8109
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 36",
+      "bcc_ward_number": 36,
+      "lat": 15.80283,
+      "lng": 74.41933,
+      "population": 5742,
+      "population_simulated": true,
+      "localities": [],
+      "approximate": true,
+      "centroid_source": "interpolated ring position (no locality assigned)",
+      "coordinates": [
+        [
+          74.41933,
+          15.80283
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 37",
+      "bcc_ward_number": 37,
+      "lat": 15.79541,
+      "lng": 74.42704,
+      "population": 5742,
+      "population_simulated": true,
+      "localities": [],
+      "approximate": true,
+      "centroid_source": "interpolated ring position (no locality assigned)",
+      "coordinates": [
+        [
+          74.42704,
+          15.79541
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 38",
+      "bcc_ward_number": 38,
+      "lat": 15.78871,
+      "lng": 74.43569,
+      "population": 5742,
+      "population_simulated": true,
+      "localities": [],
+      "approximate": true,
+      "centroid_source": "interpolated ring position (no locality assigned)",
+      "coordinates": [
+        [
+          74.43569,
+          15.78871
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 39",
+      "bcc_ward_number": 39,
+      "lat": 15.78281,
+      "lng": 74.44517,
+      "population": 5742,
+      "population_simulated": true,
+      "localities": [],
+      "approximate": true,
+      "centroid_source": "interpolated ring position (no locality assigned)",
+      "coordinates": [
+        [
+          74.44517,
+          15.78281
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 40",
+      "bcc_ward_number": 40,
+      "lat": 15.77778,
+      "lng": 74.45538,
+      "population": 5742,
+      "population_simulated": true,
+      "localities": [],
+      "approximate": true,
+      "centroid_source": "interpolated ring position (no locality assigned)",
+      "coordinates": [
+        [
+          74.45538,
+          15.77778
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 41",
+      "bcc_ward_number": 41,
+      "lat": 15.77369,
+      "lng": 74.46618,
+      "population": 5742,
+      "population_simulated": true,
+      "localities": [],
+      "approximate": true,
+      "centroid_source": "interpolated ring position (no locality assigned)",
+      "coordinates": [
+        [
+          74.46618,
+          15.77369
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 42",
+      "bcc_ward_number": 42,
+      "lat": 15.77058,
+      "lng": 74.47747,
+      "population": 5742,
+      "population_simulated": true,
+      "localities": [],
+      "approximate": true,
+      "centroid_source": "interpolated ring position (no locality assigned)",
+      "coordinates": [
+        [
+          74.47747,
+          15.77058
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 43",
+      "bcc_ward_number": 43,
+      "lat": 15.76849,
+      "lng": 74.4891,
+      "population": 5742,
+      "population_simulated": true,
+      "localities": [],
+      "approximate": true,
+      "centroid_source": "interpolated ring position (no locality assigned)",
+      "coordinates": [
+        [
+          74.4891,
+          15.76849
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 44",
+      "bcc_ward_number": 44,
+      "lat": 15.76743,
+      "lng": 74.50094,
+      "population": 5742,
+      "population_simulated": true,
+      "localities": [],
+      "approximate": true,
+      "centroid_source": "interpolated ring position (no locality assigned)",
+      "coordinates": [
+        [
+          74.50094,
+          15.76743
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 45",
+      "bcc_ward_number": 45,
+      "lat": 15.76743,
+      "lng": 74.51286,
+      "population": 5742,
+      "population_simulated": true,
+      "localities": [],
+      "approximate": true,
+      "centroid_source": "interpolated ring position (no locality assigned)",
+      "coordinates": [
+        [
+          74.51286,
+          15.76743
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 46",
+      "bcc_ward_number": 46,
+      "lat": 15.76849,
+      "lng": 74.5247,
+      "population": 5742,
+      "population_simulated": true,
+      "localities": [],
+      "approximate": true,
+      "centroid_source": "interpolated ring position (no locality assigned)",
+      "coordinates": [
+        [
+          74.5247,
+          15.76849
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 47",
+      "bcc_ward_number": 47,
+      "lat": 15.77058,
+      "lng": 74.53633,
+      "population": 5742,
+      "population_simulated": true,
+      "localities": [],
+      "approximate": true,
+      "centroid_source": "interpolated ring position (no locality assigned)",
+      "coordinates": [
+        [
+          74.53633,
+          15.77058
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 48",
+      "bcc_ward_number": 48,
+      "lat": 15.77369,
+      "lng": 74.54762,
+      "population": 5742,
+      "population_simulated": true,
+      "localities": [],
+      "approximate": true,
+      "centroid_source": "interpolated ring position (no locality assigned)",
+      "coordinates": [
+        [
+          74.54762,
+          15.77369
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 49",
+      "bcc_ward_number": 49,
+      "lat": 15.77778,
+      "lng": 74.55842,
+      "population": 5742,
+      "population_simulated": true,
+      "localities": [],
+      "approximate": true,
+      "centroid_source": "interpolated ring position (no locality assigned)",
+      "coordinates": [
+        [
+          74.55842,
+          15.77778
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 50",
+      "bcc_ward_number": 50,
+      "lat": 15.78281,
+      "lng": 74.56863,
+      "population": 5742,
+      "population_simulated": true,
+      "localities": [],
+      "approximate": true,
+      "centroid_source": "interpolated ring position (no locality assigned)",
+      "coordinates": [
+        [
+          74.56863,
+          15.78281
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 51",
+      "bcc_ward_number": 51,
+      "lat": 15.78871,
+      "lng": 74.57811,
+      "population": 5742,
+      "population_simulated": true,
+      "localities": [],
+      "approximate": true,
+      "centroid_source": "interpolated ring position (no locality assigned)",
+      "coordinates": [
+        [
+          74.57811,
+          15.78871
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 52",
+      "bcc_ward_number": 52,
+      "lat": 15.79541,
+      "lng": 74.58676,
+      "population": 5742,
+      "population_simulated": true,
+      "localities": [],
+      "approximate": true,
+      "centroid_source": "interpolated ring position (no locality assigned)",
+      "coordinates": [
+        [
+          74.58676,
+          15.79541
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 53",
+      "bcc_ward_number": 53,
+      "lat": 15.80283,
+      "lng": 74.59447,
+      "population": 5742,
+      "population_simulated": true,
+      "localities": [],
+      "approximate": true,
+      "centroid_source": "interpolated ring position (no locality assigned)",
+      "coordinates": [
+        [
+          74.59447,
+          15.80283
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 54",
+      "bcc_ward_number": 54,
+      "lat": 15.8109,
+      "lng": 74.60115,
+      "population": 5742,
+      "population_simulated": true,
+      "localities": [],
+      "approximate": true,
+      "centroid_source": "interpolated ring position (no locality assigned)",
+      "coordinates": [
+        [
+          74.60115,
+          15.8109
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 55",
+      "bcc_ward_number": 55,
+      "lat": 15.81951,
+      "lng": 74.60673,
+      "population": 5742,
+      "population_simulated": true,
+      "localities": [],
+      "approximate": true,
+      "centroid_source": "interpolated ring position (no locality assigned)",
+      "coordinates": [
+        [
+          74.60673,
+          15.81951
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 56",
+      "bcc_ward_number": 56,
+      "lat": 15.82856,
+      "lng": 74.61114,
+      "population": 5742,
+      "population_simulated": true,
+      "localities": [],
+      "approximate": true,
+      "centroid_source": "interpolated ring position (no locality assigned)",
+      "coordinates": [
+        [
+          74.61114,
+          15.82856
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 57",
+      "bcc_ward_number": 57,
+      "lat": 15.83795,
+      "lng": 74.61433,
+      "population": 5742,
+      "population_simulated": true,
+      "localities": [],
+      "approximate": true,
+      "centroid_source": "interpolated ring position (no locality assigned)",
+      "coordinates": [
+        [
+          74.61433,
+          15.83795
+        ]
+      ]
+    },
+    {
+      "name": "BCC Ward 58",
+      "bcc_ward_number": 58,
+      "lat": 15.84757,
+      "lng": 74.61626,
+      "population": 5742,
+      "population_simulated": true,
+      "localities": [],
+      "approximate": true,
+      "centroid_source": "interpolated ring position (no locality assigned)",
+      "coordinates": [
+        [
+          74.61626,
+          15.84757
+        ]
+      ]
+    }
+  ],
+  "unmapped_localities": [
+    {
+      "name": "Jadhav Nagar",
+      "verified": false
+    },
+    {
+      "name": "Yellur Road",
+      "verified": false
+    },
+    {
+      "name": "Anand Nagar",
+      "verified": false
+    },
+    {
+      "name": "Keshav Nagar",
+      "verified": false
+    }
+  ],
+  "roads": [
+    {
+      "name": "College Road",
+      "coordinates": [
+        [
+          74.5104,
+          15.8335
+        ],
+        [
+          74.5069,
+          15.845
+        ],
+        [
+          74.5083,
+          15.8403
+        ]
+      ]
+    },
+    {
+      "name": "NH-48",
+      "coordinates": [
+        [
+          74.3,
+          15.83
+        ],
+        [
+          74.45,
+          15.84
+        ],
+        [
+          74.51,
+          15.84
+        ]
+      ]
+    },
+    {
+      "name": "Khanapur Road",
+      "coordinates": [
+        [
+          74.5139,
+          15.8403
+        ],
+        [
+          74.5069,
+          15.8573
+        ],
+        [
+          74.52,
+          15.87
+        ]
+      ]
+    },
+    {
+      "name": "Congress Road",
+      "coordinates": [
+        [
+          74.5,
+          15.8306
+        ],
+        [
+          74.5069,
+          15.845
+        ]
+      ]
+    },
+    {
+      "name": "Belagavi-Khanapur Road",
+      "coordinates": [
+        [
+          74.4996,
+          15.8273
+        ],
+        [
+          74.5104,
+          15.8335
+        ]
+      ]
+    },
+    {
+      "name": "Atal Bihari Vajpayee Marg",
+      "coordinates": [
+        [
+          74.5083,
+          15.8403
+        ],
+        [
+          74.52,
+          15.847
+        ]
+      ]
+    },
+    {
+      "name": "Gokak Road",
+      "coordinates": [
+        [
+          74.5069,
+          15.8573
+        ],
+        [
+          74.52,
+          15.87
+        ],
+        [
+          74.53,
+          15.89
+        ]
+      ]
+    },
+    {
+      "name": "Solapur Road",
+      "coordinates": [
+        [
+          74.5069,
+          15.8573
+        ],
+        [
+          74.49,
+          15.86
+        ],
+        [
+          74.47,
+          15.865
+        ]
+      ]
+    }
+  ],
+  "_note": "BCC has 58 wards but the official ward-number-to-locality mapping is not public. Localities were grouped into wards 1-58 SPATIALLY (approximate: true). Populations are simulated estimates. TODO: replace with the official BCC ward map."
+}
